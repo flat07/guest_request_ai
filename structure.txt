@@ -1,0 +1,19 @@
+.
+├── .env
+├── Makefile
+├── app
+│   ├── api
+│   │   └── tickets.py
+│   ├── core
+│   │   └── ml.py
+│   ├── db
+│   │   ├── deps.py
+│   │   ├── models.py
+│   │   ├── seed.py
+│   │   └── session.py
+│   └── schemas
+│       └── ticket.py
+├── main.py
+└── pyproject.toml
+
+6 directories, 11 files
