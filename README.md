@@ -4,7 +4,7 @@ A **machine‑learning powered FastAPI service** that automatically classifies h
 
 Built end‑to‑end by a **solo developer**, designed as a **resume showcase project**, and structured for real‑world scalability.
 
-🔗 GitHub: https://github.com/yourname/guest-request-ai
+🔗 GitHub: git@github.com:flat07/guest_request_ai.git
 ---
 
 ## 📌 Project Vision
